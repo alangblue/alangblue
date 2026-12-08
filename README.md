@@ -6,13 +6,12 @@
   <img src="./typing.svg" alt="Apresentação" />
 </div>
 <br/>
----
 
-# Olá, eu sou o Alan Gonzaga 👋
+## Olá, meu nome é Alan
 
 **Analista de Dados em formação** · Último ano de Ciência da Computação (FAM) · São Paulo, Brasil
 
-Estou migrando para a área de dados e busco uma vaga de **Analista de Dados Júnior**. Trago experiência com estoque e compras, e transformo esse tipo de rotina de negócio em indicadores e dashboards.
+Entusiasta do mundo da perfumaria, jogos eletrônicos e futebol. Estou migrando para a área de dados e busco uma vaga de **Analista de Dados Júnior**. Trago experiência com estoque e compras, e transformo esse tipo de rotina de negócio em indicadores e dashboards.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/alangonz/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alangonzaga2003@hotmail.com)
 
@@ -23,8 +22,6 @@ Estou migrando para a área de dados e busco uma vaga de **Analista de Dados Jú
 ### [Relatório Comercial — Rede Aurora Odontologia](https://github.com/alangblue/educadados-powerbi)
 
 Power BI em squad (Bootcamp Educadados, dados fictícios). Fiz a identidade visual e os principais visuais da Fase 1 e as medidas DAX do funil de orçamentos na Fase 2.
-
-[![Visão geral do relatório](https://raw.githubusercontent.com/alangblue/educadados-powerbi/main/prints/visao-geral.png)](https://github.com/alangblue/educadados-powerbi)
 
 ## 📂 Outros projetos
 
