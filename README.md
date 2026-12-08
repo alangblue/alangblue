@@ -7,9 +7,7 @@
 <div align="center">
   <img src="./typing.svg" alt="Apresentação" />
 </div>
-
 <br/>
-
 ### 🚀 Sobre mim
 
 - 🎓 Graduando em **Ciência da Computação** pelo Centro Universitário das Américas (FAM).
@@ -44,9 +42,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
-
 <br/>
-
 ### 🤝 Conecte-se comigo
 
 <p align="left">
