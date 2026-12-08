@@ -6,7 +6,7 @@
 <!-- Texto dinâmico digitando -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6¢er=true&vCenter=true&width=600&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+(FAM);Focado+em+An%C3%A1lise+e+Engenharia+de+Dados;Python+%7C+SQL+%7C+Power+BI+%7C+ETL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6¢er=true&vCenter=true&width=600&lines=Estudante+de+Ciencia+da+Computacao+-+FAM;Focado+em+Analise+e+Engenharia+de+Dados;Python+%7C+SQL+%7C+Power+BI+%7C+ETL" alt="Typing SVG" />
   </a>
 </div>
 
@@ -48,7 +48,6 @@
 </p>
 
 <br/>
-
 
 ### 🤝 Conecte-se comigo
 
