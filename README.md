@@ -12,7 +12,7 @@
 ### 🚀 Sobre mim
 
 - 🎓 Graduando em **Ciência da Computação** pelo Centro Universitário das Américas (FAM).
-- 📊 Atualmente aprofundando estudos em **Análise de Dados, Engenharia de Dados (ETL) e Business Intelligence**.
+- 📊 Atualmente aprofundando estudos em **Análise de Dados e Business Intelligence**.
 - 💻 Experiência prática desenvolvendo pipelines em Python, consultas SQL e dashboards analíticos.
 - ⚡ Curiosidades: entusiasta de perfumaria, futebol e jogos eletrônicos.
 
